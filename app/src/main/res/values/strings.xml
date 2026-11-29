@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">RecipeBook</string>
+    <string name="app_subtitle">Manage Your Favorite Recipes</string>
+    <string name="recipe_title_hint">Recipe Title</string>
+    <string name="recipe_desc_hint">Recipe Description</string>
+    <string name="btn_add_sweet">ADD SWEET RECIPE</string>
+    <string name="btn_add_savory">ADD SAVORY RECIPE</string>
+    <string name="header_sweet">SWEET RECIPES</string>
+    <string name="header_savory">SAVORY RECIPES</string>
+    <string name="dialog_ok">OK</string>
+    <string name="toast_empty_fields">Please enter both recipe title and description</string>
+    <string name="toast_sweet_added">Sweet recipe added successfully!</string>
+    <string name="toast_savory_added">Savory recipe added successfully!</string>
+    <string name="toast_deleted">%1$s deleted</string>
+    <string name="delete_swipe_hint">Tip: Swipe items left or right to delete</string>
+</resources>

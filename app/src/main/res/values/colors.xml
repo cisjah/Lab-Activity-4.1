@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Terracotta Theme -->
+    <color name="primary">#D84315</color>
+    <color name="primary_dark">#BF360C</color>
+    <color name="primary_light">#FBE9E7</color>
+    <color name="accent_terracotta">#E64A19</color>
+
+    <!-- Warm Cream Backgrounds -->
+    <color name="bg_cream">#FAF5EE</color>
+    <color name="card_bg">#FFFFFF</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#2D231E</color>
+    <color name="text_secondary">#6D5D55</color>
+    <color name="text_muted">#9E8E85</color>
+
+    <!-- Flavor Specific Colors -->
+    <color name="sweet_color">#C2185B</color>
+    <color name="sweet_bg">#FCE4EC</color>
+    <color name="sweet_badge">#F8BBD0</color>
+
+    <color name="savory_color">#E65100</color>
+    <color name="savory_bg">#FFF3E0</color>
+    <color name="savory_badge">#FFE0B2</color>
+
+    <!-- Button & Accent Colors -->
+    <color name="btn_sweet">#C2185B</color>
+    <color name="btn_savory">#D84315</color>
+
+    <!-- Swipe background -->
+    <color name="delete_red">#D32F2F</color>
+    <color name="divider_color">#E0D6CD</color>
+</resources>
